@@ -78,4 +78,4 @@ This is a real-time polling application built with Node.js, Express.js, PostgreS
 This project is licensed under the MIT License. See the LICENSE file for details.
 
 ## Acknowledgments
-- Thanks to the contributors and the open-source community for their support and resources.
+- Thanks to the contributors and the open-source community for their support and resources."# -Real-Time-Polling-Application" 
